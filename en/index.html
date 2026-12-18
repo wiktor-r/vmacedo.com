@@ -11,144 +11,26 @@
 <link rel="alternate" hreflang="x-default" href="https://vmacedo.com/">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://vmacedo.com/#website","url":"https://vmacedo.com/en/","name":"Victor Aguiar-Macedo","inLanguage":"en","publisher":{"@id":"https://vmacedo.com/#victor"}},{"@type":"Person","@id":"https://vmacedo.com/#victor","name":"Victor Aguiar-Macedo","alternateName":"Carlos Victor Aguiar de Macedo","url":"https://vmacedo.com/","image":"https://vmacedo.com/img/victor.webp","jobTitle":"Design student","affiliation":{"@type":"CollegeOrUniversity","name":"Universidade de Fortaleza (Unifor)"},"address":{"@type":"PostalAddress","addressLocality":"Fortaleza","addressCountry":"BR"}}]}</script>
 <style>
-:root{--bg:#f6f0ea;--ink:#1b1720;--muted:#5d5560;--line:#1b172022;
---o:#ff5b2e;--b:#2459d6;--g:#35b058;--m:#ec3b8c;--y:#f3c22e;--v:#5a45cf;
---sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-*{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+body{max-width:36rem;margin:0 auto;padding:4rem 1.25rem;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1a1916;background:#f4f1ea}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 1.25rem}
+p,ul{margin:0 0 1rem}
+ul{padding-left:1.2rem}
 a{color:inherit;text-underline-offset:.2em}
-.ph{text-decoration:underline dotted;text-decoration-color:#1b172040;text-decoration-thickness:1.5px;text-underline-offset:.28em}
-.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
-
-/* cover: the picture fades into the page, the name rises out of it */
-.cover{position:relative;max-width:84rem;margin:0 auto}
-.hero{display:block;width:100%;height:auto;aspect-ratio:2/1;
- -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 98%),linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);
- -webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 55%,transparent 98%),linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
-.title{max-width:60rem;margin:-9vw auto 0;padding:0 1.25rem;position:relative}
-.kicker{margin:0 0 .6rem;font-size:.95rem;color:var(--muted)}
-h1{margin:0;font-size:clamp(2.7rem,9.5vw,6.8rem);line-height:.92;letter-spacing:-.045em;font-weight:800}
-h1 span{display:block}
-.thesis{margin:1.6rem 0 0;max-width:34ch;font-size:clamp(1.35rem,3.3vw,2.05rem);line-height:1.28;letter-spacing:-.015em;font-weight:500}
-.index{display:flex;gap:1.4rem;flex-wrap:wrap;margin:2rem 0 0;padding:0;list-style:none;font-size:.95rem}
-.index a{text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
-.index a::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--c);mix-blend-mode:multiply}
-.index a:hover{text-decoration:underline}
-
-section{padding:6rem 0 0}
-h2{margin:0 0 2rem;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:.8rem}
-h2::after{content:"";flex:1;height:1px;background:var(--line)}
-.lede{max-width:40rem}
-.lede p{margin:0 0 1.1rem;font-size:1.15rem}
-
-/* work: each project hangs from its disc, like the plates in the picture */
-.work{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:0 2.5rem;padding:0 0 5rem}
-.disc{position:relative;width:8rem;height:8rem}
-.disc::before,.disc::after{content:"";position:absolute;border-radius:50%;mix-blend-mode:multiply;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.disc::before{inset:0;background:var(--c);opacity:.9}
-.disc::after{width:62%;height:62%;right:-12%;bottom:-10%;background:var(--c2);opacity:.75}
-.work:hover .disc::after{transform:translate(-22%,-20%)}
-.disc span{position:absolute;left:0;top:0;width:100%;height:100%;display:grid;place-items:center;font-size:.95rem;font-weight:700;color:#fff;z-index:1}
-h3{margin:0;font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.1;letter-spacing:-.025em}
-.meta{margin:.4rem 0 1rem;color:var(--muted);font-size:.92rem}
-.what{margin:0 0 1.6rem;max-width:40rem;font-size:1.08rem}
-.shot{margin:0 0 1.6rem;aspect-ratio:16/10;border-radius:18px;display:grid;place-items:center;padding:1.5rem;text-align:center;
- border:1.5px dashed color-mix(in srgb,var(--c) 60%,transparent);
- background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 9%,transparent) 0 14px,transparent 14px 28px)}
-.shot figcaption{max-width:28rem;font-size:.92rem;color:var(--muted)}
-.shot figcaption b{display:block;margin-bottom:.3rem;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
-
-/* the scaffold: a stack of discs at first, one disc later */
-.scaffold{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:0;max-width:44rem}
-.scaffold div{border-top:1.5px solid var(--ink);padding-top:.9rem}
-.scaffold dt{font-weight:700;font-size:.92rem;display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem}
-.scaffold dt::before{content:"";width:.95rem;height:.95rem;border-radius:50%;background:var(--c);mix-blend-mode:multiply}
-.scaffold div:first-child dt::before{box-shadow:.55rem 0 0 color-mix(in srgb,var(--c) 70%,transparent),1.1rem 0 0 color-mix(in srgb,var(--c) 40%,transparent);margin-right:1.1rem}
-.scaffold div:last-child dt::before{background:transparent;border:1.5px solid var(--c)}
-.scaffold dd{margin:0;font-size:.98rem}
-
-/* method: seven questions; the discs get smaller as the help comes off */
-.layers{list-style:none;margin:0;padding:0;max-width:44rem;counter-reset:l}
-.layers li{display:grid;grid-template-columns:3.2rem 11rem minmax(0,1fr);align-items:baseline;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
-.layers li::before{content:"";justify-self:center;align-self:center;width:calc(2.4rem - var(--i)*.28rem);height:calc(2.4rem - var(--i)*.28rem);border-radius:50%;background:var(--c);mix-blend-mode:multiply;opacity:calc(1 - var(--i)*.09)}
-.layers b{font-size:1.05rem}
-.layers span{font-size:.98rem}
-
-.cut{list-style:none;margin:0;padding:0;max-width:40rem}
-.cut li{padding:0 0 1.1rem 2rem;position:relative}
-.cut li::before{content:"";position:absolute;left:0;top:.45em;width:.9rem;height:.9rem;border-radius:50%;border:1.5px dashed var(--muted)}
-
-.contact p{max-width:36rem;font-size:1.15rem;margin:0 0 1.4rem}
-.contact ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.8rem}
-.contact li a{display:inline-block;padding:.55rem 1.1rem;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:600}
-.contact li a:hover{background:var(--ink);color:var(--bg)}
-.where{margin-top:1.6rem!important;font-size:.95rem!important;color:var(--muted)}
-footer{padding:5rem 0 3rem;font-size:.9rem}
-
-@media (max-width:640px){
- .title{margin-top:-7vw}
- section{padding-top:4.5rem}
- .work{grid-template-columns:1fr;padding-bottom:4rem}
- .disc{width:4.6rem;height:4.6rem;margin-bottom:1rem}
- .disc span{font-size:.8rem}
- .scaffold{grid-template-columns:1fr}
- .layers li{grid-template-columns:2.4rem minmax(0,1fr);gap:.2rem .9rem}
- .layers li span{grid-column:2}
-}
-@media (prefers-reduced-motion:reduce){.disc::after{transition:none}.work:hover .disc::after{transform:none}}
+.lang{margin-top:2.5rem;font-size:.9rem}
 </style>
 </head>
 <body>
-<header class="cover"><img class="hero" src="/img/home-hands-wide.webp" width="1600" height="800" alt="Abstract illustration of two hands arranging colourful discs." fetchpriority="high">
-<div class="title">
-<p class="kicker ph">One line: your role and where you are, e.g. interaction designer · Fortaleza, Brazil</p>
-<h1><span>Victor</span> <span>Aguiar-Macedo</span></h1>
-<p class="thesis ph">Your thesis in one or two lines: you make tools that teach a skill by doing it, and that step out of the way until the person no longer needs them.</p>
-<ul class="index"><li><a href="#idea" style="--c:var(--o)">The idea</a></li><li><a href="#work" style="--c:var(--b)">Work</a></li><li><a href="#method" style="--c:var(--g)">How I decide</a></li><li><a href="#cut" style="--c:var(--m)">What I cut</a></li><li><a href="#contact" style="--c:var(--y)">Contact</a></li></ul>
-</div></header>
-<main class="wrap">
-<section id="idea" class="lede"><h2>The idea</h2><p class="ph">Two or three sentences on the problem: most software either does the task for people or explains it at them, and either way they are no more capable once it is gone. Say it plainly, with one everyday example.</p><p class="ph">Two or three sentences on your answer: the person acts, the tool answers, and the help comes off as the skill grows. Mention that you design and build these yourself, with AI coding agents, and test them on yourself first.</p></section>
-<section id="work"><h2>Work</h2>
-<article class="work" style="--c:var(--o);--c2:var(--m)"><div class="disc" aria-hidden="true"><span>01</span></div><div>
-<h3>Soroban trainer</h3><p class="meta ph">Year · platform · status, e.g. 2026 · iPad · in daily use</p><p class="what ph">One or two sentences: a touch abacus trainer for adults, after the Japanese kids' app SoroTouch. Say what a session feels like: short laps, a daily check, harder problems only once you are ready.</p>
-<figure class="shot"><figcaption><b>Picture</b><span class="ph">A 10–15 second screen recording of one lap on the iPad: beads moving under the finger, then the score.</span></figcaption></figure>
-<dl class="scaffold"><div><dt>At first</dt><dd class="ph">What the tool gives at the start: beads on screen, a slow pace, help when you are stuck.</dd></div><div><dt>Later</dt><dd class="ph">What it takes away: the beads disappear, then the numbers are only spoken, and you work it out in your head.</dd></div></dl>
-</div></article>
-<article class="work" style="--c:var(--b);--c2:var(--v)"><div class="disc" aria-hidden="true"><span>02</span></div><div>
-<h3>Blender Steps</h3><p class="meta ph">Year · platform · status, e.g. 2026 · Blender app template · in use</p><p class="what ph">One or two sentences: Blender showing only what you have learned so far, in five steps from “look around” to the whole program.</p>
-<figure class="shot"><figcaption><b>Picture</b><span class="ph">A near-empty Blender at step 1 next to the full interface at step 5, side by side.</span></figcaption></figure>
-<dl class="scaffold"><div><dt>At first</dt><dd class="ph">Only orbit, zoom and select are on screen; everything else is hidden.</dd></div><div><dt>Later</dt><dd class="ph">Each step opens when you choose, after you have actually done what its checklist asks; the last step is plain Blender.</dd></div></dl>
-</div></article>
-<article class="work" style="--c:var(--g);--c2:var(--y)"><div class="disc" aria-hidden="true"><span>03</span></div><div>
-<h3>vimnav.nvim</h3><p class="meta ph">Year · platform · status, e.g. 2026 · Neovim plugin · in use</p><p class="what ph">One or two sentences: a Vim movement drill inside Neovim that teaches a motion only where it saves you at least two keys.</p>
-<figure class="shot"><figcaption><b>Picture</b><span class="ph">A screen recording of one target: your keys, then the replay of the shorter route.</span></figcaption></figure>
-<dl class="scaffold"><div><dt>At first</dt><dd class="ph">Targets where a new motion clearly pays off, and the best route replayed when you miss it.</dd></div><div><dt>Later</dt><dd class="ph">The drill steps back and measures how you move in your own files, so you can see whether the habit stuck.</dd></div></dl>
-</div></article>
-<article class="work" style="--c:var(--m);--c2:var(--b)"><div class="disc" aria-hidden="true"><span>04</span></div><div>
-<h3>Boundary Sandbox</h3><p class="meta ph">Year · platform · status, e.g. 2026 · web · 14 lessons</p><p class="what ph">One or two sentences: wordless lessons for a calculus of numbers drawn as nested shapes, from a 1993 thesis. The only moves you can make are the real rules.</p>
-<figure class="shot"><figcaption><b>Picture</b><span class="ph">A short loop of one level: a form changing under the finger until it matches the goal card.</span></figcaption></figure>
-<dl class="scaffold"><div><dt>At first</dt><dd class="ph">One new rule per level, and a faint goal card to aim for.</dd></div><div><dt>Later</dt><dd class="ph">No words, no hints, no demonstrations; after the last level a door opens onto a free sandbox.</dd></div></dl>
-</div></article>
-<article class="work" style="--c:var(--y);--c2:var(--o)"><div class="disc" aria-hidden="true"><span>05</span></div><div>
-<h3>Figma lightbox</h3><p class="meta ph">Year · platform · status, e.g. 2026 · web, 3D · prototype</p><p class="what ph">One or two sentences: a playable 3D analogy for Figma's mask and boolean buttons: tinted plastic sheets on a lightbox, traced and cut by hand.</p>
-<figure class="shot"><figcaption><b>Picture</b><span class="ph">A still of the lightbox: two tinted sheets overlapping, tracing paper on top.</span></figcaption></figure>
-<dl class="scaffold"><div><dt>At first</dt><dd class="ph">The physical scene carries the meaning: sheets, rule cards, scissors.</dd></div><div><dt>Later</dt><dd class="ph">The real Figma shortcuts drive the scene, so the hands that learned it here already know Figma.</dd></div></dl>
-</div></article>
-</section>
-<section id="method"><h2>How I decide</h2><div class="lede"><p class="ph">One or two sentences: you put every project through the same seven questions, taken from learning-science research (KLI, Biggs, Ainsworth).</p></div><ol class="layers">
-<li style="--i:0;--c:var(--o)"><b>Goal</b><span class="ph">One line: what must the person be able to do afterwards?</span></li>
-<li style="--i:1;--c:var(--y)"><b>Learning</b><span class="ph">One line: does that need understanding, knowing when, or speed?</span></li>
-<li style="--i:2;--c:var(--g)"><b>Instruction</b><span class="ph">One line: which activities cause that kind of learning?</span></li>
-<li style="--i:3;--c:var(--b)"><b>Representation</b><span class="ph">One line: how the subject is shown, e.g. beads, sheets, shapes.</span></li>
-<li style="--i:4;--c:var(--v)"><b>Interface</b><span class="ph">One line: how the hands act on it.</span></li>
-<li style="--i:5;--c:var(--m)"><b>Assessment</b><span class="ph">One line: how you know it worked, e.g. a check days later.</span></li>
-<li style="--i:6;--c:var(--o)"><b>Showing up</b><span class="ph">One line: how the person gets to practise at all, every day.</span></li>
-</ol></section>
-<section id="cut"><h2>What I cut</h2><ul class="cut"><li class="ph">One entry: something you built and then removed, and why, e.g. the soroban “creatures”, dropped as a dead end.</li><li class="ph">One entry: a feature that made the tool do the work for the person, and what replaced it.</li><li class="ph">One entry: a hint or demonstration you took out because nothing should move unless the hand moves it.</li></ul></section>
-<section id="contact" class="contact"><h2>Contact</h2><p class="ph">One sentence inviting people to write: what kind of work, internship or collaboration you are looking for.</p><ul><li><a data-mail>Email</a></li><li><a href="/files/curriculo-carlos-victor-aguiar-de-macedo.pdf">CV (PDF)</a></li><li><a href="https://www.linkedin.com/in/victor-aguiar-macedo/">LinkedIn</a></li></ul><p class="where">Based in Fortaleza, Brazil (UTC−3). I speak Portuguese and English.</p></section>
+<main>
+<h1>Victor Aguiar-Macedo</h1>
+<p>Design student at the University of Fortaleza (Unifor). I work on user research, visual identity and prototypes.</p>
+<p>Based in Fortaleza, Brazil (UTC−3). I speak Portuguese and English.</p>
+<ul>
+<li><a data-mail>Email</a></li>
+<li><a href="/files/curriculo-carlos-victor-aguiar-de-macedo.pdf">CV (PDF)</a></li>
+<li><a href="https://www.linkedin.com/in/victor-aguiar-macedo/">LinkedIn</a></li>
+</ul>
 </main>
-<footer class="wrap"><p lang="pt-BR"><a href="/" hreflang="pt-BR" data-lang="pt">Ler em português</a></p></footer>
+<p class="lang" lang="pt-BR"><a href="/" hreflang="pt-BR" data-lang="pt">Ler em português</a></p>
 <script src="/mail.js" defer></script>
 </body>
 </html>
