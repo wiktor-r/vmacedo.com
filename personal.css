@@ -28,7 +28,23 @@
   border-radius:50%;background:currentColor;
 }
 .theme-toggle[aria-checked="true"]::after { left:25px; }
+.page-menu { display:none; }
 @media screen and (max-width:849px) {
+  header nav > :not(.page-menu) { display:none; }
+  header .page-menu { display:block; width:100%; }
+  .page-menu summary, .page-menu a {
+    min-height:44px;display:flex;align-items:center;width:100%;
+  }
+  .page-menu summary { cursor:pointer;list-style:none;font-weight:600;gap:.65em; }
+  .page-menu summary::-webkit-details-marker { display:none; }
+  .page-menu summary::after {
+    content:"";width:.4em;height:.4em;border:solid currentColor;
+    border-width:0 1.5px 1.5px 0;transform:rotate(45deg);
+  }
+  .page-menu[open] summary::after { transform:rotate(225deg); }
+  .page-menu a { padding-left:1rem; }
+  header .page-menu [aria-current]::before { left:2px;top:calc(50% - .125em); }
+  .page-menu summary:focus-visible { outline:2px solid currentColor;outline-offset:2px; }
   body header { padding-right:76px; }
   .theme-toggle { position:absolute; }
 }
