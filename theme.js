@@ -9,11 +9,6 @@
   root.dataset.theme = theme === 'dark' ? 'dark' : 'light'
 
   document.addEventListener('DOMContentLoaded', () => {
-    const menu = document.querySelector('.menu-toggle')
-    if (menu) {
-      menu.hidden = false
-      menu.onclick = () => menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true'))
-    }
     const button = document.querySelector('.theme-toggle')
     button.setAttribute('role', 'switch')
     button.removeAttribute('aria-pressed')
