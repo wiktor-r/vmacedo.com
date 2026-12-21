@@ -44,11 +44,11 @@
   }
   #page-links .surname { display:none; }
   #page-links [aria-current="page"] { font-weight:650; }
-  header #page-links [aria-current]::before {
-    left:12px;top:6px;width:20px;height:1.5px;
-    border-radius:0;transform:translateY(-50%);
+  header #page-links [aria-current]::before { content:none; }
+  header #page-links a[aria-current] {
+    text-decoration:underline;text-decoration-color:#ff5347;
+    text-decoration-thickness:2px;text-underline-offset:6px;
   }
-  header #page-links a[aria-current] { position:relative;padding-top:12px; }
   #page-links a:focus-visible { outline-offset:-2px; }
   .theme-toggle { display:none; }
 }
