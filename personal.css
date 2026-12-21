@@ -7,13 +7,15 @@
   --heading-gap: 123px;
 }
 @media screen {
-  :root[data-theme="dark"] {
-    color-scheme: dark;
-    --paper: #141413;
-    --ink: #faf9f5;
-    --heading-rule: #5e5d59;
-    --link-hover: #b0aea5;
+  :root {
+    --paper: light-dark(#f4f1ea, #141413);
+    --ink: light-dark(#141413, #faf9f5);
+    --heading-rule: light-dark(#aaa59d, #5e5d59);
+    --link-hover: light-dark(#141413, #b0aea5);
   }
+}
+@media screen and (min-width:850px) {
+  :root[data-theme="dark"] { color-scheme: dark; }
 }
 .theme-toggle {
   position:fixed;top:6px;right:16px;z-index:2;width:48px;height:44px;
@@ -35,7 +37,8 @@
   #page-links a { display:flex;align-items:center;min-height:44px;padding:0 6px 0 12px;white-space:nowrap; }
   #page-links .surname { display:none; }
   header #page-links [aria-current]::before { left:2px;top:calc(50% - .125em); }
-  .theme-toggle { position:relative;inset:auto;flex:none;margin-left:auto; }
+  :root { color-scheme: light dark; }
+  .theme-toggle { display:none; }
 }
 *{box-sizing:border-box}
  html{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
