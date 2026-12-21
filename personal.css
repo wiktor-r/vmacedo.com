@@ -45,10 +45,10 @@
   #page-links .surname { display:none; }
   #page-links [aria-current="page"] { font-weight:650; }
   header #page-links [aria-current]::before {
-    left:12px;top:calc(50% - .75px);width:20px;height:1.5px;
+    left:12px;top:6px;width:20px;height:1.5px;
     border-radius:0;transform:translateY(-50%);
   }
-  header #page-links a[aria-current] { position:relative; }
+  header #page-links a[aria-current] { position:relative;padding-top:12px; }
   #page-links a:focus-visible { outline-offset:-2px; }
   .theme-toggle { display:none; }
 }
