@@ -34,18 +34,17 @@
   :root { color-scheme:light; }
   body header { padding:8px clamp(22px,4vw,34px); }
   header #page-links {
-    display:flex;flex-wrap:nowrap;gap:clamp(12px,4vw,24px);
-    max-width:100%;overflow-x:auto;padding-inline-start:12px;margin-inline-start:-12px;
+    display:flex;flex-wrap:nowrap;gap:clamp(14px,5vw,28px);
+    max-width:100%;overflow-x:auto;padding:0 0 0 14px;margin-left:-14px;
   }
   #page-links > * { flex:none; }
   #page-links a {
     display:flex;align-items:center;min-height:44px;min-width:44px;
-    white-space:nowrap;text-decoration:underline;text-decoration-thickness:1px;
-    text-underline-offset:.2em;
+    white-space:nowrap;text-decoration:none;
   }
   #page-links .surname { display:none; }
-  #page-links [aria-current="page"] { font-weight:650;text-decoration:none; }
-  header #page-links [aria-current]::before { left:-10px;top:calc(50% - .125em); }
+  #page-links [aria-current="page"] { font-weight:650; }
+  header #page-links [aria-current]::before { left:-11px;top:calc(50% - .125em); }
   #page-links a:focus-visible { outline-offset:-2px; }
   .theme-toggle { display:none; }
 }
