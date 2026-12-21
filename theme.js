@@ -9,16 +9,6 @@
   root.dataset.theme = theme === 'dark' ? 'dark' : 'light'
 
   document.addEventListener('DOMContentLoaded', () => {
-    const pageNav = document.querySelector('#page-links')
-    function moveCursor() {
-      if (!pageNav || matchMedia('(min-width: 850px)').matches) return
-      const active = pageNav.querySelector('[aria-current="page"]')
-      if (!active) return
-      pageNav.style.setProperty('--cursor-left', active.offsetLeft + 'px')
-      pageNav.style.setProperty('--cursor-width', active.offsetWidth + 'px')
-    }
-    moveCursor()
-    addEventListener('resize', moveCursor)
     const button = document.querySelector('.theme-toggle')
     button.setAttribute('role', 'switch')
     button.removeAttribute('aria-pressed')
