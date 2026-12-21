@@ -32,12 +32,21 @@
 .theme-toggle[aria-checked="true"]::after { left:25px; }
 @media screen and (max-width:849px) {
   body header { display:flex;align-items:center;gap:8px;padding:6px clamp(8px,2.5vw,20px); }
-  header #page-links { min-width:0;flex-wrap:nowrap;gap:2px;overflow-x:auto;padding:3px; }
-  #page-links > * { flex:none; }
-  #page-links a { display:flex;align-items:center;min-height:44px;padding:0 6px 0 12px;white-space:nowrap; }
+  :root { color-scheme:light; }
+  header #page-links {
+    display:flex;width:100%;max-width:27rem;gap:0;flex-wrap:nowrap;
+    border:1px solid var(--heading-rule);border-radius:6px;overflow-x:auto;
+  }
+  #page-links > * { flex:1 0 auto; }
+  #page-links > * + * { border-left:1px solid var(--heading-rule); }
+  #page-links a {
+    display:flex;align-items:center;justify-content:center;min-height:44px;
+    padding:0 .5em;white-space:nowrap;
+  }
   #page-links .surname { display:none; }
-  header #page-links [aria-current]::before { left:2px;top:calc(50% - .125em); }
-  :root { color-scheme: light dark; }
+  #page-links [aria-current="page"] { background:var(--ink);color:var(--paper); }
+  header #page-links [aria-current]::before { position:static;margin-right:.45em; }
+  #page-links a:focus-visible { outline-offset:-4px; }
   .theme-toggle { display:none; }
 }
 *{box-sizing:border-box}
