@@ -1,0 +1,79 @@
+html body.ground {
+  --paper: white;
+  --bg: white;
+  --text: "Times New Roman", Times, serif;
+  --display: var(--text);
+  --soft: #171717;
+  --fig: 100%;
+  --measure: 100%;
+  --m: 0px;
+  width: min(90%, 50rem);
+  margin: auto;
+  font: 17px/1.4 var(--text);
+}
+html { background: white; scroll-padding-top: 4rem; }
+.byline {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: white;
+  text-align: center;
+  padding: .6em 0;
+  font-weight: bold;
+}
+.byline a { text-decoration: none; }
+html body.ground main.post { width: 72%; padding: 1.5em 0 4em; }
+.index {
+  float: right;
+  position: sticky;
+  top: 4rem;
+  width: 23%;
+  max-height: calc(100vh - 5rem);
+  overflow: auto;
+  text-align: right;
+  margin-top: 1.5em;
+}
+.index a { display: block; margin-bottom: .4em; }
+.index ol { list-style: none; margin: 2em 0 0; padding: 0; font-size: .9em; line-height: 1.2; }
+.index li { margin: .8em 0; }
+.index li a { color: #555; }
+.index [aria-current] { font-weight: bold; color: black; }
+html body.ground .post a, .index a:hover { color: #143bbe; text-decoration: underline; }
+html body.ground .open {
+  display: block;
+  background: white;
+  color: inherit;
+  padding: 0;
+  min-height: 0;
+  --lab: #555;
+}
+html body.ground .open h1 { font: bold 1.5em/1.1 var(--text); max-width: none; letter-spacing: normal; }
+html body.ground .open .lede { margin: 1em 0; max-width: none; opacity: 1; font: inherit; }
+html body.ground .open .meta { margin: 1em 0 !important; padding: 0 !important; max-width: none; gap: .5em; }
+html body.ground .meta b { font: bold 14px var(--text); text-transform: none; letter-spacing: normal; }
+html body.ground article { padding: 1em 0; }
+html body.ground .prose :is(p,li) { font: inherit; }
+html body.ground .prose h2, html body.ground .fx h3.t { font: bold 1.2em/1.2 var(--text); margin: 1.6em 0 .6em; letter-spacing: normal; }
+html body.ground .pull { font-size: 1.2em; margin: 1.5em 0; }
+html body.ground video[controls] { pointer-events: auto; display: block; width: 100%; height: auto; }
+@media (max-width: 46rem) {
+  .index { position: static; float: none; width: auto; text-align: left; max-height: none; margin: .5em 0; }
+  .index > a { display: inline-block; margin-right: 1em; }
+  .index ol { display: none; }
+  html body.ground main.post { width: 100%; }
+}
+@media print {
+  .byline { position: static; }
+  .index, .post footer { display: none; }
+  html body.ground main.post { width: 100%; }
+  figure { break-inside: avoid; }
+  h2 { break-after: avoid; }
+}
+html body.ground footer#contact {
+  padding: 2em 0;
+  margin: 0;
+  display: block;
+  font: inherit;
+  z-index: auto;
+}
+footer#contact p { margin-top: 1em; }
