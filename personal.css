@@ -44,12 +44,23 @@
   }
   #page-links .surname { display:none; }
   #page-links [aria-current="page"] { font-weight:650; }
-  header #page-links a[aria-current="page"] {
-    position:relative;font-weight:650;outline:1.5px solid #ff5347;
-    outline-offset:2px;
+  header #page-links {
+    position:relative;isolation:isolate;gap:0;padding:2px;margin-left:-2px;
+    border-bottom:1px solid var(--heading-rule);
   }
-  #page-links a:focus-visible { outline-offset:-2px; }
-  #page-links a:focus-visible { outline-offset:-2px; }
+  #page-links > * { position:relative;z-index:1;flex:1 1 0; }
+  #page-links a {
+    justify-content:center;padding-inline:4px;
+    white-space:nowrap;text-decoration:none;
+  }
+  #page-links a[aria-current="page"] { font-weight:650; }
+  #page-links a:focus-visible { outline-offset:-3px; }
+  #page-links::after {
+    content:"";position:absolute;z-index:2;pointer-events:none;
+    left:var(--cursor-left,0px);top:0;width:var(--cursor-width,0px);height:100%;
+    border:2px solid #171717;border-radius:2px;
+    transition:left 180ms ease-out,width 180ms ease-out;
+  }
   .theme-toggle { display:none; }
 }
 *{box-sizing:border-box}
