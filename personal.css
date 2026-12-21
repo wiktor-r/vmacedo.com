@@ -48,7 +48,7 @@
     position:relative;isolation:isolate;gap:0;padding:2px;margin-left:-2px;
     border-bottom:1px solid var(--heading-rule);
   }
-  #page-links > * { position:relative;z-index:1;flex:1 1 0; }
+  #page-links > * { position:relative;z-index:1;flex:none; }
   #page-links a {
     justify-content:center;padding-inline:4px;
     white-space:nowrap;text-decoration:none;
