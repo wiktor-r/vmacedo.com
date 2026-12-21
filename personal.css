@@ -44,7 +44,10 @@
   }
   #page-links .surname { display:none; }
   #page-links [aria-current="page"] { font-weight:650; }
-  header #page-links [aria-current]::before { left:-11px;top:calc(50% - .125em); }
+  header #page-links [aria-current]::before {
+    left:50%;top:1px;width:7px;height:7px;transform:translateX(-50%);
+  }
+  header #page-links a[aria-current] { position:relative;padding-top:10px; }
   #page-links a:focus-visible { outline-offset:-2px; }
   .theme-toggle { display:none; }
 }
