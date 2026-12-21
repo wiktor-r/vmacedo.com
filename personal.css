@@ -43,7 +43,8 @@
   }
   .page-menu[open] summary::after { transform:rotate(225deg); }
   .page-menu a { padding-left:1rem; }
-  header .page-menu [aria-current]::before { left:2px;top:calc(50% - .125em); }
+  header .page-menu summary[aria-current] { position:relative; }
+  header .page-menu summary[aria-current]::before { top:calc(50% - .125em); }
   .page-menu summary:focus-visible { outline:2px solid currentColor;outline-offset:2px; }
   body header { padding-right:76px; }
   .theme-toggle { position:absolute; }
