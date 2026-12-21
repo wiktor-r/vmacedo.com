@@ -45,6 +45,7 @@
  main h1,main h2{font-size:1.45em;font-weight:465;line-height:1.31;letter-spacing:-0.006em;text-wrap:balance;margin:0 0 13px}
  main section+section,.intro+section{margin-top:29px}
  p,ul{margin:0}p+p,.meta{margin-top:12px}p+p{text-indent:13px}
+ main > .intro ~ p{text-indent:0}
  p,li{hyphens:manual}ul{padding:0;list-style:none}
  li+li{margin-top:12px}.list span,.meta b{display:block}
  .close nav{display:flex;gap:1em}[hidden]{display:none!important}
