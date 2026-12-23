@@ -1,5 +1,5 @@
 # vmacedo.com: everything is public. Search engines, AI search/assistants
-# and AI training crawlers are all allowed on purpose (a portfolio wants to be found).
+# and AI training crawlers are all allowed on purpose.
 User-agent: *
 Allow: /
 

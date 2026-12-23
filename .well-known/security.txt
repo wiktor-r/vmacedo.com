@@ -1,4 +1,4 @@
 Contact: mailto:victormac@edu.unifor.br
-Expires: 2027-12-22T00:00:00Z
+Expires: 2027-12-23T00:00:00Z
 Preferred-Languages: en, pt
 Canonical: https://vmacedo.com/.well-known/security.txt

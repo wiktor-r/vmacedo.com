@@ -10,6 +10,7 @@
   :root {
     --paper: light-dark(#f4f1ea, #141413);
     --ink: light-dark(#141413, #faf9f5);
+    --muted: light-dark(#6b6862, #9b9890);
     --heading-rule: light-dark(#aaa59d, #5e5d59);
     --link-hover: light-dark(#141413, #b0aea5);
   }
@@ -91,14 +92,19 @@
  main a{text-decoration-thickness:var(--stroke-width)}
  main{max-width:calc(46ch + 68px);margin:auto;padding:clamp(44px,7vw,72px) clamp(22px,4vw,34px) 48px}
  main h1,main h2{font-size:1.45em;font-weight:465;line-height:1.31;letter-spacing:-0.006em;text-wrap:balance;margin:0 0 13px}
- main section+section,.intro+section{margin-top:29px}
- p,ul{margin:0}p+p,.meta{margin-top:12px}p+p{text-indent:13px}
+ main h3{font-size:1em;font-weight:590;line-height:1.35;margin:28px 0 12px;color:var(--muted)}
+ main section+section,main p+section{margin-top:29px}
+ p,ul,ol{margin:0}p+p,.meta{margin-top:12px}p+p{text-indent:13px}
  main > .intro ~ p{text-indent:0}
- p,li{hyphens:manual}ul{padding:0;list-style:none}
- li+li{margin-top:12px}.list span,.meta b{display:block}
+ p,li{hyphens:manual}ul{padding:0;list-style:none}ol{padding-left:1.3em}
+ li+li{margin-top:16px}.list span,.meta b{display:block}
+.note{color:var(--muted)}
+section p + ul{margin-top:16px}
+.list strong{font-weight:590}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em}
  .close nav{display:flex;gap:1em}[hidden]{display:none!important}
 @media screen {
-  main section+section:has(h2),.intro+section:has(h2){margin-top:var(--heading-gap)}
+  main section+section:has(h2),main p+section:has(h2){margin-top:var(--heading-gap)}
 }
 @media screen and (min-width:850px){
   html{overscroll-behavior-y:none}
