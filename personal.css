@@ -2,7 +2,6 @@
   color-scheme: light;
   --paper: #f4f1ea;
   --ink: #141413;
-  --heading-rule: #aaa59d;
   --stroke-width: 1.5px;
   --heading-gap: 123px;
 }
@@ -11,7 +10,6 @@
     --paper: light-dark(#f4f1ea, #141413);
     --ink: light-dark(#141413, #faf9f5);
     --muted: light-dark(#6b6862, #9b9890);
-    --heading-rule: light-dark(#aaa59d, #5e5d59);
     --link-hover: light-dark(#141413, #b0aea5);
   }
 }
@@ -91,7 +89,7 @@
  main a:hover{color:var(--link-hover, var(--ink))}
  main a{text-decoration-thickness:var(--stroke-width)}
  main{max-width:calc(46ch + 68px);margin:auto;padding:clamp(44px,7vw,72px) clamp(22px,4vw,34px) 48px}
- main h1,main h2{font-size:1.45em;font-weight:465;line-height:1.31;letter-spacing:-0.006em;text-wrap:balance;margin:0 0 13px}
+ main h1,main h2{font-family:"Nata Sans",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-size:24px;font-weight:600;line-height:30px;letter-spacing:0;text-wrap:balance;margin:0 0 13px}
  main h3{font-size:1em;font-weight:590;line-height:1.35;margin:28px 0 12px;color:var(--muted)}
  main section+section,main p+section{margin-top:29px}
  p,ul,ol{margin:0}p+p,.meta{margin-top:12px}p+p{text-indent:13px}
@@ -119,7 +117,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em}
   main{width:100%;margin-block:0;padding-top:var(--page-top)}
 }
 
-main h1, main h2 { border-bottom: var(--stroke-width) solid var(--heading-rule); padding-bottom: .3em; }
 header nav { flex-wrap: wrap; }
 header a { position: relative; }
 :is(a,button):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
